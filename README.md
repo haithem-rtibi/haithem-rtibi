@@ -54,6 +54,8 @@ I design **AI Agent Harnesses** to ship test-gated software fast without sacrifi
 
 | Repository | Scope | Artifacts |
 | :--- | :--- | :--- |
+| [**`Competition-Platform`**](https://github.com/haithem-rtibi/Competition-Platform) *(`v1.0.0`)* | Open-source competition/hackathon monorepo (`Turborepo`, `Next.js 16`, `React 19`, `Supabase PostgreSQL + RLS`): `12` SQL migrations, triggers, hardened `SECURITY DEFINER` RPCs, leader-only auth, flexible judge modes, and `@dnd-kit` roster board. **Green GitHub Actions CI (`148/148` `Vitest` tests; action guards mocked, not live PG RLS integration tests).** *Not deployed live yet; `v2.0` roadmap in planning.* | `TypeScript` · `MIT` · [CI Green](https://github.com/haithem-rtibi/Competition-Platform/actions) |
+| [**`eco-lave`**](https://github.com/haithem-rtibi/eco-lave) | Hybrid physical/digital e-commerce platform (`Laravel 13`, `Filament v5`, `Alpine.js`, `Tailwind CSS`): dual-factor tracking with server-side redaction, private receipt storage, `lockForUpdate()` atomic stock, `FR/AR/TN/EN` RTL/LTR, PWA, and `12` `PHPUnit` feature test files. *Base deployed for a live Tunisian storefront; GitHub CI & repo cleanup pending.* | `PHP` · `Laravel 13` · `12` test files |
 | [**`gemma-4-e4b-tunisian-lora`**](https://github.com/haithem-rtibi/gemma-4-e4b-tunisian-lora) | 4-bit `QLoRA` fine-tune of Google **Gemma 4 E4B** for Tunisian Arabic & Arabizi reasoning, with CPU-only `GGUF` (`llama.cpp`) benchmarks. | `Python` · `Unsloth` · [Hugging Face Weights](https://huggingface.co/haithem-rtibi/gemma-4-e4b-tunisian-lora) |
 | [**`antigravity-arabic-rtl`**](https://github.com/haithem-rtibi/antigravity-arabic-rtl) | Open-source plugin enforcing Right-to-Left (RTL) & Bidirectional (BiDi) isolation for mixed Arabic/code AI engineering workflows. | `MIT` · `6 ★` |
 | [**`BlindCell`**](https://github.com/haithem-rtibi/BlindCell) *(Open R&D Sandbox)* | Non-production research lab & multi-agent planning workflow (`v1 → v3`, **docs & specs only — no code/benchmarks**). Orchestrated a 4-agent adversarial technical roundtable and a 2-agent Human+AI workflow debate, opening the result for human and AI contributors. | `R&D` · `MIT` · [`STATUS.md`](https://github.com/haithem-rtibi/BlindCell/blob/main/STATUS.md) |
@@ -66,7 +68,7 @@ I design **AI Agent Harnesses** to ship test-gated software fast without sacrifi
 <kbd>AI Agent Harness Engineering</kbd> <kbd>Harness-of-Harnesses</kbd> <kbd>Human-to-Harness</kbd> <kbd>MCP</kbd> <kbd>RAG (pgvector / sqlite-vec / FTS5)</kbd> <kbd>Tool-Calling Guardrails</kbd> <kbd>QLoRA / GGUF (llama.cpp)</kbd>
 
 **Full-Stack & Web**  
-<kbd>TypeScript</kbd> <kbd>Next.js 16</kbd> <kbd>React 19</kbd> <kbd>Tailwind CSS</kbd> <kbd>shadcn/ui</kbd> <kbd>REST / WebSockets</kbd> <kbd>Offline-First PWA</kbd>
+<kbd>TypeScript</kbd> <kbd>Next.js 16</kbd> <kbd>React 19</kbd> <kbd>Turborepo</kbd> <kbd>Tailwind CSS</kbd> <kbd>shadcn/ui</kbd> <kbd>Alpine.js</kbd> <kbd>Laravel 13 / Filament v5</kbd> <kbd>REST / WebSockets</kbd> <kbd>Offline-First PWA</kbd>
 
-**Backend, Data & Systems**  
-<kbd>Rust (tokio · axum · sqlx · no_std)</kbd> <kbd>PostgreSQL</kbd> <kbd>Drizzle ORM</kbd> <kbd>SQLite WAL</kbd> <kbd>Better Auth</kbd> <kbd>Durable Queues</kbd> <kbd>Docker</kbd>
+**Backend, Data, Testing & Systems**  
+<kbd>Rust (tokio · axum · sqlx · no_std)</kbd> <kbd>PostgreSQL</kbd> <kbd>Supabase (RLS)</kbd> <kbd>Drizzle ORM</kbd> <kbd>SQLite WAL</kbd> <kbd>Better Auth</kbd> <kbd>Durable Queues</kbd> <kbd>Vitest</kbd> <kbd>PHPUnit</kbd> <kbd>GitHub Actions CI</kbd> <kbd>Docker</kbd>

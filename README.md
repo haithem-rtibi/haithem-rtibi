@@ -53,7 +53,7 @@ I design **AI Agent Harnesses** to ship production software fast without sacrifi
 | :--- | :--- | :--- |
 | [**`gemma-4-e4b-tunisian-lora`**](https://github.com/haithem-rtibi/gemma-4-e4b-tunisian-lora) | 4-bit `QLoRA` fine-tune of Google **Gemma 4 E4B** for Tunisian Arabic & Arabizi reasoning, with CPU-only `GGUF` (`llama.cpp`) benchmarks. | `Python` · `Unsloth` · [Hugging Face Weights](https://huggingface.co/haithem-rtibi/gemma-4-e4b-tunisian-lora) |
 | [**`antigravity-arabic-rtl`**](https://github.com/haithem-rtibi/antigravity-arabic-rtl) | Open-source plugin enforcing Right-to-Left (RTL) & Bidirectional (BiDi) isolation for mixed Arabic/code AI engineering workflows. | `MIT` · `6 ★` |
-| [**`BlindCell`**](https://github.com/haithem-rtibi/BlindCell) *(Pre-Code Blueprint)* | AI-assisted design & adversarial review blueprint (`v1 → v3`) for a local-first vault — **no implementation, benchmarks, or audit yet**. Public example of `Harness-of-Harnesses` specs, threat modeling, and source-backed vs. unverified tracking. | `Docs` · `MIT` · [`STATUS.md`](https://github.com/haithem-rtibi/BlindCell/blob/main/STATUS.md) |
+| [**`BlindCell`**](https://github.com/haithem-rtibi/BlindCell) *(Open R&D Sandbox)* | Non-production research lab & multi-agent planning workflow (`v1 → v3`, **docs & specs only — no code/benchmarks**). Orchestrated a 4-agent adversarial technical roundtable and a 2-agent Human+AI workflow debate, opening the result for human and AI contributors. | `R&D` · `MIT` · [`STATUS.md`](https://github.com/haithem-rtibi/BlindCell/blob/main/STATUS.md) |
 
 ---
 

@@ -1,7 +1,7 @@
 # `haithem-rtibi`
 
 **AI-First Full-Stack & AI Agent Harness Engineer**  
-Building production `TypeScript / Next.js` systems, `Harness-of-Harnesses` multi-agent workflows, and zero-unsafe `Rust` backends.
+Building test-gated `TypeScript / Next.js` systems, `Harness-of-Harnesses` multi-agent workflows, and zero-unsafe `Rust` backends.
 
 [![Email](https://img.shields.io/badge/MAIL-haitjemrtibi%40gmail.com-0F172A?style=flat-square&labelColor=1E293B&color=0F172A)](mailto:haitjemrtibi@gmail.com)
 [![Timezone](https://img.shields.io/badge/TZ-Tunisia_UTC%2B1_CET-0F172A?style=flat-square&labelColor=1E293B&color=0F172A)](https://github.com/haithem-rtibi)
@@ -19,31 +19,34 @@ delivery = "High-velocity AI-first shipping backed by automated test & security 
 
 ### `01.` Engineering Workflow (`Harness-of-Harnesses`)
 
-I design **AI Agent Harnesses** to ship production software fast without sacrificing reliability — moving beyond single-prompt coding into structured **Human-to-Harness** and **Harness-to-Harness** execution.
+I design **AI Agent Harnesses** to ship test-gated software fast without sacrificing reliability — moving beyond single-prompt coding into structured **Human-to-Harness** and **Harness-to-Harness** execution.
 
 | Stage | Mechanism | Engineering Outcome |
 | :--- | :--- | :--- |
 | **`01` Human-to-Harness** | Architecture Decision Records (`ADRs`), typed contracts, and explicit system invariants | Explicit invariants before code generation |
 | **`02` Harness-of-Harnesses** | Scoped multi-agent orchestration across planning, implementation, and adversarial review | High-velocity shipping across multi-division codebases without bottlenecks |
 | **`03` Deterministic Gates** | Automated unit/E2E suites, RBAC boundaries, causal guardrails, and human-in-the-loop checks | Automated test & security boundaries before merge |
-| **`04` Production Ship** | Iterative delivery, strict CI checks, and zero-drift specs across `TypeScript`, `Rust`, and `MCP` | Pragmatic, maintainable systems built to evolve fast |
+| **`04` CI-Gated Ship** | Iterative delivery, strict CI checks, and zero-drift specs across `TypeScript`, `Rust`, and `MCP` | Pragmatic, maintainable systems built to evolve fast |
 
 ---
 
 ### `02.` Flagship Systems Engineering — **AgroVolt AI** *(Private Team Monorepo)*
 
-> **Role:** Systems Architect · Backend Services, Rust Protocol & AI Agent Harness Engineer  
-> **Context:** Multi-disciplinary engineering team for **Horizon'UP 2027** (*AI & Energy*, ENSIIE Paris)  
-> **Verification:** [Official Horizon University Announcement — Horizon'UP 2027](https://www.facebook.com/share/p/1L2BX8uW3k/) · *Live architecture & code walkthrough available on request.*
+> **Role:** Division Lead (`packages/smp`, `services`, `firmware`) · System Architect *(separate Hardware PCB & SaaS tracks; co-reviewed PRs)*  
+> **Period:** Nov–Dec 2026 · **Context:** Multi-disciplinary team for **Horizon'UP 2027** (*AI & Energy*, ENSIIE Paris)  
+> **Verification:** [Official Horizon University Announcement — Horizon'UP 2027](https://www.facebook.com/share/p/1L2BX8uW3k/) · *`PR #82` snapshot; live architecture, code & preprint `v1.4` walkthrough on request.*  
+> **Verified Baseline (`PR #82`):** `13` Rust workspace crates (`+1` excluded `smp-esp32`) · `7` `#![no_std]` · `#![forbid(unsafe_code)]` · `0` Clippy/Rustdoc warnings · `191/191` host/E2E tests · **Host/SIL simulated only (`0%` physical HW tested)**
 
 | Subsystem | Architecture & Engineering Scope | Status |
 | :--- | :--- | :---: |
-| **`SMP/1` Binary Protocol** | `#![forbid(unsafe_code)]`, `#![no_std]` Rust · `Noise_IK`, `Ed25519`, `BLAKE2s` · security-audited wire & policy layer | ![Done](https://img.shields.io/badge/DONE-059669?style=flat-square) |
-| **Rust Services & Gateway** | `axum`, `tokio`, `sqlx` (`SQLite WAL` / `PostgreSQL`) · encrypted cloud-relay tunnel · passive `Shadow Twin` | ![Done](https://img.shields.io/badge/DONE-059669?style=flat-square) |
-| **Multi-Tenant SaaS & PWA** | `Next.js 16`, `React 19`, `TypeScript`, `PostgreSQL`, `Drizzle ORM`, `Better Auth` · `<150 ms` offline failover & outbox queues | ![Done](https://img.shields.io/badge/DONE-059669?style=flat-square) |
-| **Embedded MCU Runtime** | `#![no_std]` `ESP32-S3` HAL & fail-safe deterministic policy engine (`0%` AI on MCU) | ![Done](https://img.shields.io/badge/DONE-059669?style=flat-square) |
-| **AI Bridge & MCP Contracts** | Rust `smp-ai-bridge`, proposal guardrails, RBAC-isolated `MCP` namespaces, and pluggable 5-layer `AI` architecture | ![Done](https://img.shields.io/badge/DONE-059669?style=flat-square) |
-| **AI Runtime & Full Integration** | Hybrid RAG (`pgvector` + `sqlite-vec`/FTS5) rollout, hardware bring-up, and ENSIIE Paris jury demo | ![Active](https://img.shields.io/badge/IN_PROGRESS-D97706?style=flat-square) |
+| **`SMP/1` Binary Protocol** | `7` crates (`5` `#![no_std]`), `#![forbid(unsafe_code)]`, `Noise_IK`, `Ed25519`, `BLAKE2s` · `110/110` tests · `62 B` vs `179 B` JSON (`-65.4%`) | ![Host Verified](https://img.shields.io/badge/HOST_VERIFIED-059669?style=flat-square) |
+| **Rust Services & Gateway** | `axum`, `tokio`, `sqlx` (`SQLite WAL` / `PostgreSQL`), encrypted cloud-relay tunnel, passive `Shadow Twin` · `45/45` tests · `99 µs` TCP `p99` (`90 µs` under `16` tarpits, SIL) | ![Host Verified](https://img.shields.io/badge/HOST_VERIFIED-059669?style=flat-square) |
+| **AI Bridge & Guardrails** | Rust `services/smp-ai-bridge` (`10/10` within `services/` tests) enforcing proposal & confirmation guardrails for agent tool commands | ![Bridge Done](https://img.shields.io/badge/BRIDGE_DONE-059669?style=flat-square) |
+| **Embedded MCU Runtime** | `#![no_std]` `smp-esp32` logic & fail-safe policy (`0%` AI on MCU) · `36/36` host tests · `0%` physically tested on silicon (`Board v1.2` / `Pi 2` / `380V` pending `[FW-05]`) | ![HW Pending](https://img.shields.io/badge/HW_PENDING-D97706?style=flat-square) |
+| **Multi-Tenant SaaS & PWA** | Architecture & contracts designed by me; implemented by separate SaaS track (`Next.js 16`, `React 19`, `PostgreSQL`, `Drizzle ORM`, `Better Auth`, offline failover / outbox queue design) | ![Architected](https://img.shields.io/badge/ARCHITECTED-0F4C81?style=flat-square) |
+| **5-Layer AI, MCP & Bring-Up** | `ai/` track (5-layer AI, RBAC-isolated `MCP`, hybrid RAG `pgvector` / `sqlite-vec` / FTS5: `[AI-01]` unlocked → `[AI-00, AI-02..06]`), hardware bring-up `[FW-05]`, and ENSIIE Paris jury demo | ![In Progress](https://img.shields.io/badge/IN_PROGRESS-D97706?style=flat-square) |
+
+*Host/SIL benchmarks (`smp-bench --release`, `PR #82`): `9 / 10 / 19 µs` InMemory RTT · `10,000/10,000` 1-bit + `2,000/2,000` 3-bit EMI & `256/256` truncated UART rejected · `0.0%` stale replay · `100%` `BLAKE2s` tamper detection · `250 ms` dry-run / `400 ms` USB cutoffs (`<500 ms`). Earlier preprint `v1.4` snapshots `152/152` tests (paper text MIT-licensed).*
 
 ---
 
